@@ -5,7 +5,7 @@
 * Users can use a demo login
 * Users can't use access notes without logging in
 ### 2. Hosting on Heroku (1/22/18)
-### 3. Notes (1/25/18,2 days)
+### 3. Notes (1/25/18, 2 days)
 * Be able to create and delete notes
 * Limit access to only user's own notes
 * Organize notes by most recently created/edited
