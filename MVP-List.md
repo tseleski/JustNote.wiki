@@ -3,7 +3,7 @@
 ### 1. New account creation, login, and guest/demo login (1/23/18)
 * Users can sign up, sign in, log out
 * Users can use a demo login
-* Users can't use access notes without logging in
+* Users can't access notes without logging in
 ### 2. Hosting on Heroku (1/22/18)
 ### 3. Notes (1/25/18, 2 days)
 * Be able to create and delete notes
