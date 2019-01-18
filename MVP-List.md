@@ -6,7 +6,7 @@
 * Users can't access notes without logging in
 ### 2. Hosting on Heroku (1/22/18)
 ### 3. Notes (1/25/18, 2 days)
-* Be able to create and delete notes
+* Be able to create, edit and delete notes
 * Limit access to only user's own notes
 * Organize notes by most recently created/edited
 ### 4. Rich Text Editing (1/27/18, 2 days)
