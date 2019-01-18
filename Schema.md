@@ -1,6 +1,6 @@
 # Database Schema
 
-### Users
+### users
 | Column          | Data Type     | Details                 |
 | --------------- | ------------- | ----------------------- |
 | id              | integer       | not null, primary key   |
@@ -10,7 +10,7 @@
 | created_at      | datetime      | not null                |
 | updated_at      | datetime      | not null                |
 
-### Notebooks
+### notebooks
 
 | Column          | Data Type     | Details                    |
 | --------------- | ------------- | -----------------------    |
@@ -20,7 +20,7 @@
 | created_at      | datetime      | not null                   |
 | updated_at      | datetime      | not null                   |
 
-### Notes
+### notes
 | Column          | Data Type     | Details                    |
 | --------------- | ------------- | -----------------------    |
 | id              | integer       | not null, primary key      |
@@ -31,7 +31,7 @@
 | created_at      | datetime      | not null                   |
 | updated_at      | datetime      | not null                   |
 
-### Tags
+### tags
 | Column          | Data Type     | Details                    |
 | --------------- | ------------- | -----------------------    |
 | id              | integer       | not null, primary key      |
@@ -39,7 +39,7 @@
 | created_at      | datetime      | not null                   |
 | updated_at      | datetime      | not null                   |
 
-### Taggings
+### taggings
 | Column          | Data Type     | Details                             |
 | --------------- | ------------- | ----------------------------------- |
 | id              | integer       | not null, primary key               |
