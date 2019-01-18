@@ -20,7 +20,7 @@
 | created_at      | datetime      | not null                                |
 | updated_at      | datetime      | not null                                |
 
- * title unique on user_id 
+ * `title` unique on `user_id`
 
 ### notes
 | Column          | Data Type     | Details                                 |
@@ -50,4 +50,4 @@
 | created_at      | datetime      | not null                         |
 | updated_at      | datetime      | not null                         |
 
-* tag_id and note_id unique on each other
+* `tag_id` and `note_id` unique on each other
