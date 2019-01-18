@@ -19,4 +19,5 @@
 * Logged in users can add and remove tags
 * Logged in users can view notes by tag
 ### 7. Production README (2/1/18, 0.5 days)
-### BONUS: Ability to search through user's notes
+### BONUS: 
+* Ability to search through user's notes
