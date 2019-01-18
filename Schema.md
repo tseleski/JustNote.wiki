@@ -15,10 +15,12 @@
 | Column          | Data Type     | Details                                 |
 | --------------- | ------------- | -----------------------                 |
 | id              | integer       | not null, primary key                   |
-| title           | string        | not null, unique on user_id             |
+| title           | string        | not null                                |
 | user_id         | integer       | not null, index, foreign key            |
 | created_at      | datetime      | not null                                |
 | updated_at      | datetime      | not null                                |
+
+ * title unique on user_id 
 
 ### notes
 | Column          | Data Type     | Details                                 |
@@ -40,10 +42,12 @@
 | updated_at      | datetime      | not null                   |
 
 ### taggings
-| Column          | Data Type     | Details                                          |
-| --------------- | ------------- | -----------------------------------              |
-| id              | integer       | not null, primary key                            |
-| tag_id          | integer       | not null, index, unique on note_id, foreign key  |
-| note_id         | integer       | not null, index, unique on tag_id, foreign key   |
-| created_at      | datetime      | not null                                         |
-| updated_at      | datetime      | not null                                         |
+| Column          | Data Type     | Details                          |
+| --------------- | ------------- | ---------------------------------|
+| id              | integer       | not null, primary key            |
+| tag_id          | integer       | not null, index, foreign key     |
+| note_id         | integer       | not null, index, foreign key     |
+| created_at      | datetime      | not null                         |
+| updated_at      | datetime      | not null                         |
+
+* tag_id and note_id unique on each other
