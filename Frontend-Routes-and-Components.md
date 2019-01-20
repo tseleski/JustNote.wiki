@@ -3,7 +3,10 @@ Components
 + `Root`
   + `App`
     + `NavBar`
-    + (main component goes here)
+    + Main Component - composed of:
+       + `Side NavBar`
+       + `Notes Index`
+       + `Notes Show`
     + `Footer` (only for splash page)
 
 The following routes, contained within in `App`, will render components between `NavBar` and `Footer`.
