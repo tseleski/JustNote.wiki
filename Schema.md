@@ -28,7 +28,6 @@
 | id              | integer       | not null, primary key                   |
 | title           | string        | not null, unique on user_id             |
 | content         | text          | not null                                |
-| user_id         | integer       | not null, index, foreign key            |
 | notebook_id     | integer       | not null, index, foreign key            |
 | created_at      | datetime      | not null                                |
 | updated_at      | datetime      | not null                                |
