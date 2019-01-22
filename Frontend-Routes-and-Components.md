@@ -20,7 +20,7 @@ The following routes, contained within in `App`, will render components between 
 + `/notes`
   + `NotesIndex`
     + `NotesIndexItem`
-    + `NotesShow`
+  + `NotesShow` 
 + `/notes/new`
   + `NoteForm`
 + `/notes/edit`
@@ -28,7 +28,7 @@ The following routes, contained within in `App`, will render components between 
 + `/notebooks/:notebookId`
   + `NotebooksIndex`
     + `NotebooksIndexItem`
-    + `NotebooksShow`
+  + `NotebooksShow` (`FilteredNotesShow`)
 + `/tags`
   + `TagsIndex`
-  + `TagsShow`
+  + `TagsShow` (`FilteredNotesShow`)
