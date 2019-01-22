@@ -31,4 +31,5 @@
 + `POST /api/tags` - create a new tag 
 
 ### `taggings`
++ `POST /api/tagging/` - create new tag association
 + `DELETE /api/tagging/:tagging_id` - delete tag association from note
