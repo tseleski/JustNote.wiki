@@ -26,7 +26,7 @@
 | Column          | Data Type     | Details                                 |
 | --------------- | ------------- | -----------------------                 |
 | id              | integer       | not null, primary key                   |
-| title           | string        | not null, unique on user_id             |
+| title           | string        | not null                                |
 | content         | text          | not null                                |
 | notebook_id     | integer       | not null, index, foreign key            |
 | created_at      | datetime      | not null                                |
