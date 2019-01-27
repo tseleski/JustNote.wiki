@@ -1,6 +1,6 @@
 # Welcome to the JustNote wiki!  
 
-[JustNote Live!]()  
+[JustNote Live!](https://just-note.herokuapp.com/#/)  
 
 ### JustNote Proposal  
 + [MVP List](https://github.com/tseleski/JustNote/wiki/MVP-List)
