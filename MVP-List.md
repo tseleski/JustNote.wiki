@@ -1,6 +1,6 @@
 # MVP List
 
-### 1. New account creation, login, and guest/demo login (1/23/18)
+### 1. New account creation, login, and guest/demo login (1/23/18, 1.5 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login
 * Users can't access notes without logging in
