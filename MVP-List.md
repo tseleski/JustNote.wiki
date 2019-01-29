@@ -14,7 +14,7 @@
 * Clean user interface
 ### 5. Notebooks (1/29/18, 2 days)
 * Organize notes into individual notebooks
-* Organize notebooks by most recently updated
+* Be able to create, edit, and delete notebooks
 * Have notebooks show the notes they contain
 ### 6. Tags (1/31/18, 2 days)
 * Logged in users can add and remove tags
