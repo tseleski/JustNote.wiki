@@ -17,7 +17,7 @@
 * Be able to create, edit, and delete notebooks
 * Have notebooks show the notes they contain
 ### 6. Tags (1/31/18, 2 days)
-* Logged in users can add and remove tags to individual notes
+* Logged in users can add and remove tags to/from individual notes
 * Logged in users can delete a tag from all notes
 ### 7. Production README (2/1/18, 0.5 days)
 ### BONUS: 
